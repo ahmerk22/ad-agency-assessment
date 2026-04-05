@@ -1,0 +1,12 @@
+version: "3.9"
+
+services:
+  ai-microservice:
+    build: .
+    ports:
+      - "5001:5001"
+    env_file:
+      - .env
+    volumes:
+      - .:/app
+      - /app/node_modules

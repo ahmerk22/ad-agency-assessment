@@ -1,0 +1,26 @@
+{
+  "campaigns": [
+    {
+      "id": "c001",
+      "name": "Lumiere Summer Launch",
+      "client": "Lumiere Skincare",
+      "status": "active",
+      "budget": 50000,
+      "spend": 32450,
+      "impressions": 2400000,
+      "clicks": 48000,
+      "conversions": 1200
+    },
+    {
+      "id": "c002",
+      "name": "Nova Fitness Push",
+      "client": "Nova Fitness",
+      "status": "paused",
+      "budget": 30000,
+      "spend": 18000,
+      "impressions": 1200000,
+      "clicks": 21000,
+      "conversions": 430
+    }
+  ]
+}
